@@ -1,0 +1,41 @@
+name: ishop
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.6.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^4.0.0
+  flutter_svg: ^2.2.0
+  get_it: ^8.2.0
+  conditional_builder_null_safety: ^0.0.6
+  flutter_bloc: ^9.1.1
+  bloc: ^9.0.0
+  cloud_firestore: ^6.0.0
+  dartz: ^0.10.1
+  internet_connection_checker: ^3.0.1
+  list_picker: ^1.2.0
+  lottie: ^3.3.1
+  toastification: ^3.0.3
+  shared_preferences: ^2.5.3
+ 
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - "assets/logo.svg"
+    - "assets/user animation.json"
+    - 'assets/icon.png'
+    - 'assets/user_icon.png'
+    - 'assets\item.svg'

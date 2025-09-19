@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "219422137092",
+    "project_id": "ishop-f90db",
+    "storage_bucket": "ishop-f90db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:219422137092:android:ccc7fb291e9e38bbd1ce51",
+        "android_client_info": {
+          "package_name": "com.example.ishop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBiKNKr7HjJPyQM02HH2inhRCKiW5Xzles"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
